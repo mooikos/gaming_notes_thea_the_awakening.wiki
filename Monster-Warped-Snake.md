@@ -1,0 +1,11 @@
+# lvl 1
+
+- health: ?-6-?
+- damage: ?-3-?
+- poison: ?-1-?
+
+# lvl 2
+
+- health: ?-8-?
+- damage: ?-2-?
+- poison: ?-4-?

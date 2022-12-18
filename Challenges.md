@@ -1,0 +1,3 @@
+# Types
+
+- [Physical](Challenge---Physical)
