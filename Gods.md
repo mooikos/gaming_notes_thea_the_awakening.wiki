@@ -1,7 +1,7 @@
 # Horos
 
 1. villagers during night have +1 damage & +2 damage_ranged
-2.
+2. villagers have +2 stealth
 3.
 4.
 5.
