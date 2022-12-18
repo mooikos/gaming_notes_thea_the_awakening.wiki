@@ -11,3 +11,22 @@
                 - Result: +1 experience
   - (2) I am a deity you know .. (SKIP TUTORIAL)
     - ?
+
+# Part 2
+
+- Theodore welcomes you. Well hello there ..
+  - (1) so what now ?
+    - EVENTS, such as meeting me, will occur throughout ..
+      - (1) Right. Events can occur at any time ..
+        - Many events will ask you to bring stuff ..
+          - (1) Right, we can GATHER by setting up camp ..
+            - Good. Now events can lead to conversations ..
+              - (1) Alright, point me in the direction of ..
+                - Result: +1 reasearch & +1 experience
+  - (2) oh, sorry, I'll come back late
+    - ?
+  - (?)
+  - (?)
+  - (?)
+  - (?)
+  - (?)
