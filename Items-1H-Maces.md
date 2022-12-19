@@ -61,3 +61,23 @@
     <td>1</td>
   </tr>
 </table>
+
+# Living Club X (4 x Dryad Wood)
+
+**2 x Mithril**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+    <th>Attractiveness</th>
+    <th>Perception</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>26</td>
+    <td>5</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+</table>
