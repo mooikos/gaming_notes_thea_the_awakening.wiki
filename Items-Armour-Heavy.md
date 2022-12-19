@@ -179,3 +179,23 @@
     <td>3</td>
   </tr>
 </table>
+
+# Full Plate Armour (16 x Gold)
+
+**13 x Malachite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>103</td>
+    <td>17</td>
+    <td>4</td>
+    <td>8</td>
+  </tr>
+</table>
