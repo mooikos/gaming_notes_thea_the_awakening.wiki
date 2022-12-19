@@ -115,3 +115,19 @@
     <td>3</td>
   </tr>
 </table>
+
+# Stone Warhammer (10 x Quartz)
+
+**6 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>320</td>
+    <td>10</td>
+  </tr>
+</table>
