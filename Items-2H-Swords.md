@@ -80,6 +80,7 @@
 <table>
   <tr>
     <th></th>
+    <th>Weight</th>
   </tr>
   <tr>
     <td>Normal</td>
@@ -92,15 +93,16 @@
     <th></th>
     <th>Weight</th>
     <th>Damage</th>
-    <th>Poison</th>
     <th>Shielding</th>
+    <th>Poison</th>
+
   </tr>
   <tr>
     <td>Normal</td>
     <td>85</td>
     <td>7</td>
-    <td>4</td>
     <td>6</td>
+    <td>4</td>
   </tr>
 </table>
 
