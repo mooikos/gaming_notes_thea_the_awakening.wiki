@@ -47,3 +47,21 @@
     <td>3</td>
   </tr>
 </table>
+
+# Heavy Monster Chopper (10 x Monster Bone)
+
+**6 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>160</td>
+    <td>23</td>
+    <td>3</td>
+  </tr>
+</table>
