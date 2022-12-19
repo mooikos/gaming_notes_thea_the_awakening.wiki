@@ -82,6 +82,12 @@
     <td>6</td>
     <td>1</td>
   </tr>
+  <tr>
+    <td>Good</td>
+    <td>45</td>
+    <td>7</td>
+    <td>1</td>
+  </tr>
 </table>
 
 **6 x Dark Wood**
