@@ -285,3 +285,21 @@
     <td>8</td>
   </tr>
 </table>
+
+# Scaled Armour (12 x Scaled Leather)
+
+**8 x Dryad Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>84</td>
+    <td>15</td>
+    <td>2</td>
+  </tr>
+</table>
