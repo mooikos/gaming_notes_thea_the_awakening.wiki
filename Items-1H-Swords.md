@@ -1392,15 +1392,17 @@
   </tr>
 </table>
 
-**58 x Granite**
+**? x Granite**
 <table>
   <tr>
     <th></th>
+    <th>Weight</th>
     <th>Damage</th>
     <th>Shielding</th>
   </tr>
   <tr>
     <td>Normal</td>
+    <td>58</td>
     <td>4</td>
     <td>5</td>
   </tr>
