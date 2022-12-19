@@ -155,3 +155,49 @@
     <td>1</td>
   </tr>
 </table>
+
+# Silky Vest (8 x Spidersilk)
+
+**8 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>32</td>
+    <td>7</td>
+  </tr>
+</table>
+
+**6 x Monster Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>68</td>
+    <td>8</td>
+  </tr>
+</table>
+
+**8 x Ruby**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Random</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>24</td>
+    <td>8</td>
+    <td>["+1 backstab", "+6 craft", "+1 divination", "+1 find_weakness", "+1 herbalism"]</td>
+  </tr>
+</table>
