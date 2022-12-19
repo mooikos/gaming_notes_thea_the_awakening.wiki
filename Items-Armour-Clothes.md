@@ -1,3 +1,5 @@
+# Fur Coat (2 x Fur Leather)
+
 **6 x Amber**
 <table>
   <tr>
