@@ -65,3 +65,61 @@
     <td>2</td>
   </tr>
 </table>
+
+# Hatchet (4 x Iron)
+
+**5 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>90</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**3 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>70</td>
+    <td>7</td>
+  </tr>
+</table>
+
+**3 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>100</td>
+    <td>7</td>
+  </tr>
+</table>
+
+**5 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Damage</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>8</td>
+    <td>2</td>
+  </tr>
+</table>
