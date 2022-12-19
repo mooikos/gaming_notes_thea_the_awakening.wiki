@@ -917,3 +917,225 @@
     <td>1</td>
   </tr>
 </table>
+
+# Svarogs Needle (3 x Gold)
+
+**3 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>30</td>
+    <td>3</td>
+    <td>5</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**5 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>27</td>
+    <td>3</td>
+    <td>5</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**2 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>52</td>
+    <td>4</td>
+    <td>5</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**3 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>42</td>
+    <td>4</td>
+    <td>5</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**2 x Granite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>40</td>
+    <td>4</td>
+    <td>5</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**3 x Malachite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>27</td>
+    <td>5</td>
+    <td>6</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**3 x Fur Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>36</td>
+    <td>3</td>
+    <td>6</td>
+    <td>2</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**3 x Steel**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>48</td>
+    <td>7</td>
+    <td>6</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**3 x Gold**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>24</td>
+    <td>5</td>
+    <td>6</td>
+    <td>3</td>
+  </tr>
+</table>
+
+**3 x Silver**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>42</td>
+    <td>6</td>
+    <td>6</td>
+    <td>2</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**5 x Topaz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>27</td>
+    <td>5</td>
+    <td>7</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**5 x Ruby**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>22</td>
+    <td>5</td>
+    <td>7</td>
+    <td>2</td>
+  </tr>
+</table>
