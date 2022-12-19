@@ -131,3 +131,23 @@
     <td>10</td>
   </tr>
 </table>
+
+# Warhammer (7 x Steel)
+
+**5 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>101</td>
+    <td>16</td>
+  </tr>
+</table>
