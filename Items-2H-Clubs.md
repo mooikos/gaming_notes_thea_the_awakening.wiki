@@ -81,3 +81,19 @@
     <td>12</td>
   </tr>
 </table>
+
+# Big Hammer (7 x Iron)
+
+**5 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>120</td>
+    <td>8</td>
+  </tr>
+</table>
