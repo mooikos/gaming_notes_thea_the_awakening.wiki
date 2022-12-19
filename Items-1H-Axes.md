@@ -144,3 +144,52 @@
   </tr>
 </table>
 
+# Citrine Axe (4 x Quartz)
+
+**5 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>130</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**3 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>83</td>
+    <td>8</td>
+  </tr>
+</table>
+
+**5 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>130</td>
+    <td>8</td>
+    <td>2</td>
+  </tr>
+</table>
