@@ -114,11 +114,13 @@
 <table>
   <tr>
     <th></th>
+    <th>Weight</th>
     <th>Damage</th>
     <th>Poison</th>
   </tr>
   <tr>
     <td>Normal</td>
+    <td></td>
     <td>8</td>
     <td>2</td>
   </tr>
