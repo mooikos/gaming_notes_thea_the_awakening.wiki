@@ -151,3 +151,33 @@
     <td>16</td>
   </tr>
 </table>
+
+# Doctors Medicus (10 x Wood)
+
+**5 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>150</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**6 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>220</td>
+    <td>6</td>
+  </tr>
+</table>
