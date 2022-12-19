@@ -27,3 +27,37 @@
     <td>2</td>
   </tr>
 </table>
+
+# Bramblewood Club (4 x Dark Wood)
+
+**2 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>52</td>
+    <td>2</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**2 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>60</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+</table>
