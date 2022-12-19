@@ -127,3 +127,25 @@
     <td>4</td>
   </tr>
 </table>
+
+# Claw Of Veles (6 x Dragon Bone)
+
+**5 x Moonstone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage:</th>
+    <th>Shielding</th>
+    <th>Leech</th>
+    <th>Magic</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>120</td>
+    <td>24</td>
+    <td>8</td>
+    <td>10</td>
+    <td>2</td>
+  </tr>
+</table>
