@@ -207,3 +207,73 @@
     </td>
   </tr>
 </table>
+
+# Quilted Cloth (8 x String)
+
+**6 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>76</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**6 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>76</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**5 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**8 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>40</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**6 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>76</td>
+    <td>6</td>
+  </tr>
+</table>
