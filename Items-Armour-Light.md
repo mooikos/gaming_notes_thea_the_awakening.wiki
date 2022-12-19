@@ -198,6 +198,12 @@
     <td>Normal</td>
     <td>24</td>
     <td>8</td>
-    <td>["+1 backstab", "+6 craft", "+1 divination", "+1 find_weakness", "+1 herbalism"]</td>
+    <td>
+      +1 backstab<br>
+      +6 craft<br>
+      +1 divination<br>
+      +1 find_weakness<br>
+      +1 herbalism
+    </td>
   </tr>
 </table>
