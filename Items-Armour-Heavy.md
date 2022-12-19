@@ -303,3 +303,23 @@
     <td>2</td>
   </tr>
 </table>
+
+# Chainmail Armour (16 x Steel)
+
+**13 x Ruby**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Random</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>218</td>
+    <td>24</td>
+    <td>7</td>
+    <td>+2 adrenaline_boost<br>+4 animal_kindship<br>+2 distraction<br>+2 sturdiness</td>
+  </tr>
+</table>
