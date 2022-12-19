@@ -48,3 +48,80 @@
     <td>Normal</td>
   </tr>
 </table>
+
+# Sword Of Darkness (7 x Dark Wood)
+
+**4 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Bad</td>
+    <td>94</td>
+    <td>7</td>
+    <td>6</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>113</td>
+    <td>5</td>
+    <td>4</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**4 x Iron**
+<table>
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+  </tr>
+</table>
+
+**5 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Poison</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>85</td>
+    <td>7</td>
+    <td>4</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**5 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>128</td>
+    <td>11</td>
+    <td>7</td>
+    <td>4</td>
+  </tr>
+</table>
