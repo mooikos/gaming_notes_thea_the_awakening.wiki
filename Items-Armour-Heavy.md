@@ -79,3 +79,51 @@
     <td>5</td>
   </tr>
 </table>
+
+# Tree Spirit Blessing (20 x Elven Wood)
+
+**10 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Attractiveness</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>220</td>
+    <td>17</td>
+    <td>3</td>
+    <td>4</td>
+  </tr>
+</table>
+
+**10 x Mithril**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Attractiveness</th>
+    <th>Perception</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>190</td>
+    <td>25</td>
+    <td>5</td>
+    <td>4</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>143</td>
+    <td>30</td>
+    <td>6</td>
+    <td>5</td>
+    <td>1</td>
+  </tr>
+</table>
