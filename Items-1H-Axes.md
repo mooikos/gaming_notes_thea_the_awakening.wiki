@@ -125,3 +125,22 @@
     <td>2</td>
   </tr>
 </table>
+
+# Monster Menace (7 x Monster Bone)
+
+**5 x Elven Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>100</td>
+    <td>12</td>
+    <td>2</td>
+  </tr>
+</table>
+
