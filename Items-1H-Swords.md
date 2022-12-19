@@ -1,0 +1,183 @@
+# Primal Ward (5 x Ancient Wood)
+
+**3 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>43</td>
+    <td>6</td>
+    <td>6</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**2 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>65</td>
+    <td>7</td>
+    <td>6</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**3 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>55</td>
+    <td>7</td>
+    <td>6</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**3 x Scaled Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>40</td>
+    <td>7</td>
+    <td>6</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**2 x Granite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>53</td>
+    <td>8</td>
+    <td>6</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**5 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>40</td>
+    <td>7</td>
+    <td>6</td>
+    <td>7</td>
+  </tr>
+</table>
+
+**3 x Fur Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>49</td>
+    <td>7</td>
+    <td>6</td>
+    <td>6</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**3 x Steel**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>61</td>
+    <td>11</td>
+    <td>6</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**5 x Topaz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>40</td>
+    <td>9</td>
+    <td>7</td>
+    <td>7</td>
+  </tr>
+</table>
+
+**5 x Ruby**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>35</td>
+    <td>9</td>
+    <td>8</td>
+    <td>6</td>
+  </tr>
+</table>
