@@ -251,3 +251,23 @@
     <td>6</td>
   </tr>
 </table>
+
+# The Beast Slasher (6 x Monster Bone)
+
+**5 x Malachite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>75</td>
+    <td>11</td>
+    <td>6</td>
+    <td>4</td>
+  </tr>
+</table>
