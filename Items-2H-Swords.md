@@ -149,3 +149,43 @@
     <td>2</td>
   </tr>
 </table>
+
+# The Blessed Bonepicker (6 x Enchanted Bone)
+
+**4 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Magic</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>84</td>
+    <td>10</td>
+    <td>6</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**5 x Ruby**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Curse</th>
+    <th>Magic</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>70</td>
+    <td>13</td>
+    <td>8</td>
+    <td>1</td>
+    <td>2</td>
+  </tr>
+</table>
