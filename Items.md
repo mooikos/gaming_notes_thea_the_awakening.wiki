@@ -25,7 +25,3 @@
 
 - [Crafting](Tools-Crafting)
 - [Gathering](Tools-Gathering)
-
-# List
-
-- [Training Sword](Item-Training-Sword)
