@@ -1653,3 +1653,23 @@
     <td>7</td>
   </tr>
 </table>
+
+# Wrathof mokosh (4 x Obsidian)
+
+**3 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Stealth</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>106</td>
+    <td>6</td>
+    <td>5</td>
+    <td>2</td>
+  </tr>
+</table>
