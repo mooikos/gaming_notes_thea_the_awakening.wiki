@@ -127,3 +127,55 @@
     <td>1</td>
   </tr>
 </table>
+
+# Fur Jacket (12 x Fur Leather)
+
+**8 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>176</td>
+    <td>11</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**8 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>176</td>
+    <td>12</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**6 x Gold**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>120</td>
+    <td>12</td>
+    <td>2</td>
+    <td>3</td>
+  </tr>
+</table>
