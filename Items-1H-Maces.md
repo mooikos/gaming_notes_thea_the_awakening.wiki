@@ -81,3 +81,21 @@
     <td>1</td>
   </tr>
 </table>
+
+# Morning Star (4 x Elven Wood)
+
+**2 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>36</td>
+    <td>2</td>
+    <td>1</td>
+  </tr>
+</table>
