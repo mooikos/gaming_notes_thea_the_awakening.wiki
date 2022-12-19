@@ -320,7 +320,12 @@
     <td>218</td>
     <td>24</td>
     <td>7</td>
-    <td>+2 adrenaline_boost<br>+4 animal_kindship<br>+2 distraction<br>+2 sturdiness</td>
+    <td>
+      +2 adrenaline_boost<br>
+      +4 animal_kindship<br>
+      +2 distraction<br>
+      +2 sturdiness
+    </td>
   </tr>
 </table>
 
