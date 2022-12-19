@@ -277,3 +277,47 @@
     <td>6</td>
   </tr>
 </table>
+
+# Natures Skin (8 x Vine)
+
+**6 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>84</td>
+    <td>8</td>
+  </tr>
+</table>
+
+**6 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>84</td>
+    <td>9</td>
+  </tr>
+</table>
+
+**8 x Malachite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>48</td>
+    <td>9</td>
+  </tr>
+</table>
