@@ -99,3 +99,19 @@
     <td>1</td>
   </tr>
 </table>
+
+# Spike Club (3 x Iron)
+
+**2 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>50</td>
+    <td>3</td>
+  </tr>
+</table>
