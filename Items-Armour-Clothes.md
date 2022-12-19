@@ -157,3 +157,37 @@
     <td>1</td>
   </tr>
 </table>
+
+# Silk Tunic / Vest (4 x Spidersilk)
+
+**6 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>22</td>
+    <td>5td>
+  </tr>
+</table>
+
+**6 x Dryad Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>20</td>
+    <td>10</td>
+  </tr>
+</table>
