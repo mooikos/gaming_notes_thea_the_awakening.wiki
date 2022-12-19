@@ -93,3 +93,35 @@
     <td>3</td>
   </tr>
 </table>
+
+# Sharp Stone Leg (6 x Quartz)
+
+**4 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>200</td>
+    <td>15</td>
+  </tr>
+</table>
+
+**6 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>180</td>
+    <td>16</td>
+    <td>3</td>
+  </tr>
+</table>
