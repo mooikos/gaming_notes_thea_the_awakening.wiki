@@ -115,3 +115,39 @@
     <td>3</td>
   </tr>
 </table>
+
+# Mace (3 x Steel)
+
+**3 x Clay**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>66</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**2 x Gold**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+    <th>Will</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>44</td>
+    <td>4</td>
+    <td>1</td>
+  </tr>
+</table>
