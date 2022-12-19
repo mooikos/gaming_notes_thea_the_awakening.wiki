@@ -245,3 +245,43 @@
     <td>2</td>
   </tr>
 </table>
+
+# Living Abyss Guard (16 x Mithrill)
+
+**12 x Enchanted Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Perception</th>
+    <th>Magic</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>232</td>
+    <td>32</td>
+    <td>8</td>
+    <td>5</td>
+    <td>4</td>
+  </tr>
+</table>
+
+**10 x Mithrill**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Perception</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>182</td>
+    <td>37</td>
+    <td>9</td>
+    <td>8</td>
+  </tr>
+</table>
