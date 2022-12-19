@@ -97,3 +97,21 @@
     <td>8</td>
   </tr>
 </table>
+
+# Giants Toy (10 x Obsidian)
+
+**5 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+    <th>Stealth</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>270</td>
+    <td>14</td>
+    <td>3</td>
+  </tr>
+</table>
