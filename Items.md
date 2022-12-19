@@ -2,26 +2,26 @@
 
 ## Weapons & Shields
 
-- [1H Axes](1H-Axes)
-- [1H Maces](1H-Maces)
-- [1H Swords](1H-Swords)
-- [2H Axes](2H-Axes)
-- [2H Clubs](2H-Clubs)
-- [2H Pikes](2H-Pikes)
-- [2H Staves](2H-Staves)
-- [2H Swords](2H-Swords)
-- [Bows](Bows)
-- [Jewelries](Jewelries)
-- [Trinkets](Trinkets)
+- [1H Axes](Items-1H-Axes)
+- [1H Maces](Items-1H-Maces)
+- [1H Swords](Items-1H-Swords)
+- [2H Axes](Items-2H-Axes)
+- [2H Clubs](Items-2H-Clubs)
+- [2H Pikes](Items-2H-Pikes)
+- [2H Staves](Items-2H-Staves)
+- [2H Swords](Items-2H-Swords)
+- [Bows](Items-Bows)
+- [Jewelries](Items-Jewelries)
+- [Trinkets](Items-Trinkets)
 
 ## Armours
 
-- [Armour Clothes](Armour-Clothes)
-- [Armour Light](Armour-Light)
-- [Armour Medium](Armour-Medium)
-- [Armour Heavy](Armour-Heavy)
+- [Armour Clothes](Items-Armour-Clothes)
+- [Armour Light](Items-Armour-Light)
+- [Armour Medium](Items-Armour-Medium)
+- [Armour Heavy](Items-Armour-Heavy)
 
 ## Tools
 
-- [Crafting](Tools-Crafting)
-- [Gathering](Tools-Gathering)
+- [Crafting](Items-Tools-Crafting)
+- [Gathering](Items-Tools-Gathering)
