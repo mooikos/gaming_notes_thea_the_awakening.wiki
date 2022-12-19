@@ -17,3 +17,89 @@
     <td>0</td>
   </tr>
 </table>
+
+# Leather Shirt (2 x Leather)
+
+**4 x String**
+<table>
+  <tr>
+    <th></th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+  </tr>
+</table>
+
+**2 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>24</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**6 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>30</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**6 x Malachite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>30</td>
+    <td>3</td>
+  </tr>
+</table>
+
+**6 x Topaz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Magic</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>30</td>
+    <td>4</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**4 x Spidersilk**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>16</td>
+    <td>3</td>
+  </tr>
+</table>
