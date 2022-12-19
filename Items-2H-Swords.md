@@ -345,3 +345,21 @@
     <td>6</td>
   </tr>
 </table>
+
+# Great Sword (5 x Steel)
+
+**4 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>84</td>
+    <td>12</td>
+    <td>6</td>
+  </tr>
+</table>
