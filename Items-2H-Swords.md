@@ -189,3 +189,65 @@
     <td>2</td>
   </tr>
 </table>
+
+# Blunt Great Sword (5 x Iron)
+
+**4 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+  </tr>
+</table>
+
+**5 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+  </tr>
+</table>
+
+**5 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Bad</td>
+    <td>78</td>
+    <td>4</td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>65</td>
+    <td>6</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**4 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>90</td>
+    <td>8</td>
+    <td>6</td>
+  </tr>
+</table>
