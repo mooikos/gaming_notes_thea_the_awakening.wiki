@@ -193,3 +193,19 @@
     <td>2</td>
   </tr>
 </table>
+
+# Axe (4 x Steel)
+
+**3 x Granite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>90</td>
+    <td>13</td>
+  </tr>
+</table>
