@@ -29,3 +29,49 @@
     <td>18</td>
   </tr>
 </table>
+
+# Heavy Hatchet (6 x Iron)
+
+**6 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>120</td>
+    <td>12</td>
+  </tr>
+</table>
+
+**6 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Poison</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>120</td>
+    <td>16</td>
+    <td>3</td>
+  </tr>
+</table>
+
+**4 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>100</td>
+    <td>15</td>
+  </tr>
+</table>
