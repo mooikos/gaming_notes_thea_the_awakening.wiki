@@ -191,3 +191,59 @@
     <td>10</td>
   </tr>
 </table>
+
+# Plain Shirt (4 x String)
+
+**4 x String**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>16</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**2 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>20</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**6 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**4 x Spidersilk**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>12</td>
+    <td>3</td>
+  </tr>
+</table>
