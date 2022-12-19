@@ -1,0 +1,29 @@
+# Tibia Club (4 x Bone)
+
+**2 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>52</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**2 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Blunt</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>60</td>
+    <td>2</td>
+  </tr>
+</table>
