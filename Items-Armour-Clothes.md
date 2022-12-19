@@ -170,7 +170,7 @@
   <tr>
     <td>Normal</td>
     <td>22</td>
-    <td>5td>
+    <td>5</td>
   </tr>
 </table>
 
