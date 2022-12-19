@@ -20,6 +20,7 @@
 <table>
   <tr>
     <th></th>
+    <th>Weight</th>
   </tr>
   <tr>
     <td>Normal</td>
@@ -30,6 +31,7 @@
 <table>
   <tr>
     <th></th>
+    <th>Weight</th>
   </tr>
   <tr>
     <td>Normal</td>
@@ -40,6 +42,7 @@
 <table>
   <tr>
     <th></th>
+    <th>Weight</th>
   </tr>
   <tr>
     <td>Normal</td>
