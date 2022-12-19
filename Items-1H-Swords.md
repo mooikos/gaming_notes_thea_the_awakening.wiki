@@ -895,3 +895,25 @@
     <td>2</td>
   </tr>
 </table>
+
+# Kosteys Stabber (4 x Enchanted Bone)
+
+**3 x Silver**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Magic</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>70</td>
+    <td>9</td>
+    <td>6</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+</table>
