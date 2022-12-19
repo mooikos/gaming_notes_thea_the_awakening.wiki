@@ -199,3 +199,49 @@
     <td>8</td>
   </tr>
 </table>
+
+# Heavy Armour (16 x Iron)
+
+**12 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**13 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>199</td>
+    <td>16</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**10 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>260</td>
+    <td>18</td>
+    <td>2</td>
+  </tr>
+</table>
