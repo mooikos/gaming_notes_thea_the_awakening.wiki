@@ -2028,3 +2028,179 @@
     <td>7</td>
   </tr>
 </table>
+
+# Training Sword (5 x Wood)
+
+**3 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>68</td>
+    <td>1</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**5 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>65</td>
+    <td>1</td>
+    <td>5</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>49</td>
+    <td>1</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**2 x Quartz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>90</td>
+    <td>2</td>
+    <td>5</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>68</td>
+    <td>2</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**3 x Scaled Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>65</td>
+    <td>2</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**3 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>80</td>
+    <td>3</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**3 x Granite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>78</td>
+    <td>3</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**3 x Fur Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>74</td>
+    <td>2</td>
+    <td>5</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**3 x Steel**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>86</td>
+    <td>5</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**5 x Topaz**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>65</td>
+    <td>3</td>
+    <td>6</td>
+  </tr>
+</table>
+
+**5 x Ruby**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>60</td>
+    <td>3</td>
+    <td>7</td>
+  </tr>
+</table>
