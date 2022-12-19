@@ -61,3 +61,21 @@
     <td>3</td>
   </tr>
 </table>
+
+# Live Lianas Shell (20 x Dryad Wood)
+
+**10 x Steel**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>180</td>
+    <td>22</td>
+    <td>5</td>
+  </tr>
+</table>
