@@ -340,3 +340,23 @@
     <td>5</td>
   </tr>
 </table>
+
+# Snowy Peak (7 x Mithrill)
+
+**6 x Malachite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Perception</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>67</td>
+    <td>11</td>
+    <td>16</td>
+    <td>4</td>
+  </tr>
+</table>
