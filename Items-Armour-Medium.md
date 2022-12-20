@@ -101,6 +101,7 @@
   </tr>
   <tr>
     <td>Good</td>
+    <td>?</td>
     <td>8</td>
     <td>1</td>
   </tr>
