@@ -176,3 +176,33 @@
     <td>2</td>
   </tr>
 </table>
+
+# Dew Drop (8 x Elven Wood)
+
+**4 x Fur Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Attractiveness</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>80</td>
+    <td>4</td>
+    <td>5</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>60</td>
+    <td>5</td>
+    <td>6</td>
+    <td>4</td>
+    <td>1</td>
+  </tr>
+</table>
