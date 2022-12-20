@@ -434,3 +434,77 @@
     <td>2</td>
   </tr>
 </table>
+
+# Round Shield (8 x Wood)
+
+**4 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>104</td>
+    <td>3</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>120</td>
+    <td>2</td>
+    <td>3</td>
+  </tr>
+</table>
+
+**6 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>98</td>
+    <td>2</td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>74</td>
+    <td>2</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**4 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>120</td>
+    <td>3</td>
+    <td>4</td>
+  </tr>
+</table>
