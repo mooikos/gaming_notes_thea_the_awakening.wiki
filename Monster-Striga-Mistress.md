@@ -1,0 +1,21 @@
+# lvl 6
+
+- health: ?-19-?
+- shielding: ?-6-?
+- damage: ?-16-?
+- poison: ?-2-?
+- leech: ?-9-?
+
+# lvl 7
+
+- health: ?-28-?
+- shielding: ?-8-?
+- damage: ?-21-?
+- leech: ?-10-?
+
+# lvl 8
+
+- health: ?-31-?
+- shielding: ?-10-?
+- damage: ?-25-?
+- leech: ?-8-?
