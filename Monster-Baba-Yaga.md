@@ -1,7 +1,7 @@
 # lvl 6
 
 - health: ?-30-?
-- shielding: 1-?
+- shielding: ?-1-?
 - piercing: ?-20-?
 - poison: ?-3-?
 
