@@ -1,6 +1,6 @@
 # You stumble across some ruins of an old city engulfed in mist and mistery.
 
-**1/1**
+- **1/1**
 - (1) (1 skull) Search.
   - (1/1) You search the ruins and find an interesting building to explore, but it seems half submerged in water. As you enter, a creature comes out from the waters and attack you!
     - (1) (fight) To arms!
