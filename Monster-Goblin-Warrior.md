@@ -9,8 +9,8 @@
 
 # lvl 4
 
-- health: ?-5-24-?
-- shielding: ?-1-9-?
+- health: ?-10-25-?
+- shielding: ?-1-11-?
 - damage: 0 or ?-12-30-?
 - piercing: 0 or ?-17-?
 - blunt: 0 or ?-22-?
