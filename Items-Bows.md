@@ -131,3 +131,31 @@
     <td>0</td>
   </tr>
 </table>
+
+# Wooden Bow (4 x Wood)
+
+**4 x String**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**3 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Ranged Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>58</td>
+    <td>3</td>
+  </tr>
+</table>
