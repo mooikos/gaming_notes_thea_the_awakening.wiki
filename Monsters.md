@@ -22,6 +22,11 @@
 - [Goblin Shaman](Monster-Goblin-Shaman)
 - [Goblin Warrior](Monster-Goblin-Warrior)
 - [Hulking Rat](Monster-Hulking-Rat)
+- [Malicious Spider](Monster-Malicious-Spider)
+- [Orc Fighter](Monster-Orc-Fighter)
+- [Orc Matriarch](Monster-Orc-Matriarch)
+- [Orc Witch](Monster-Orc-Witch)
+- [Orc Worker](Monster-Orc-Worker
 - [Skeleton](Monster-Skeleton)
 - [Utopiec](Monster-Utopiec)
 - [Warped Snake](Monster-Warped-Snake)
