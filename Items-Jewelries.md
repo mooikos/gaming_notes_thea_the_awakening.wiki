@@ -267,3 +267,75 @@
     <td>1</td>
   </tr>
 </table>
+
+# Metal Ring (4 x Iron)
+
+**4 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**4 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Distraction</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**4 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**4 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Distraction</th>
+    <th>Armour</th>
+    <th>Folklore</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>3</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+</table>
