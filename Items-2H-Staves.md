@@ -125,3 +125,43 @@
     <td>7</td>
   </tr>
 </table>
+
+# Short Staff (5 x Wood)
+
+**3 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**5 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Piercing</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>65</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Clay**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
