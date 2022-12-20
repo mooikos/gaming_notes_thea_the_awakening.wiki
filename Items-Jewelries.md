@@ -377,3 +377,27 @@
     <td>1</td>
   </tr>
 </table>
+
+# Guard Bracelet (4 x Steel)
+
+**4 x Gold**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Find Weakness</th>
+    <th>Damage</th>
+    <th>Ranged Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>6</td>
+    <td>4</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+</table>
