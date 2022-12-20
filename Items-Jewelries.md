@@ -79,3 +79,81 @@
     <td>6</td>
   </tr>
 </table>
+
+# Ivory Bracelet (4 x Bone)
+
+**4 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Backstab</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Backstab</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Backstab</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Backstab</th>
+    <th>Gathering</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>6</td>
+    <td>2</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Backstab</th>
+    <th>Folklore</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+</table>
