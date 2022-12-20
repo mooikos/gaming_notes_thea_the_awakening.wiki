@@ -243,3 +243,27 @@
     <td>1</td>
   </tr>
 </table>
+
+# Gold Signet (4 x Gold)
+
+**4 x Elven Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Feint</th>
+    <th>Ranged Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>5</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>4</td>
+    <td>4</td>
+    <td>1</td>
+  </tr>
+</table>
