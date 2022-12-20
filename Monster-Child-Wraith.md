@@ -1,0 +1,6 @@
+# lvl 1
+
+- health: ?-28-?
+- damage: ?-2-?
+- poison: ?-14-?
+- leech: ?-14-?
