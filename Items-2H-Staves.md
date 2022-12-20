@@ -109,3 +109,19 @@
     <td>0</td>
   </tr>
 </table>
+
+# Pointy End (10 x Wicker)
+
+**3 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Piercing</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>55</td>
+    <td>7</td>
+  </tr>
+</table>
