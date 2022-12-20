@@ -1,7 +1,7 @@
 # lvl 1
 
 - health: ?-2-4-?
-- shielding: 0-1-?
+- shielding: 0 | 1-?
 - piercing: ?-1-3-?
 - poison: ?-1-2-?
 
