@@ -11,6 +11,7 @@
 - [2H Staves](Items-2H-Staves)
 - [2H Swords](Items-2H-Swords)
 - [Bows](Items-Bows)
+- [Crossbows](Items-Crossbows)
 - [Jewelries](Items-Jewelries)
 - [Trinkets](Items-Trinkets)
 
