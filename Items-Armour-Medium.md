@@ -158,3 +158,85 @@
     <td>1</td>
   </tr>
 </table>
+
+# Leather Jerkin (12 x Leather)
+
+**8 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>152</td>
+    <td>10</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**8 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>152</td>
+    <td>9</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**7 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>114</td>
+    <td>11</td>
+    <td>3</td>
+  </tr>
+</table>
+
+**6 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>132</td>
+    <td>11</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**8 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>152</td>
+    <td>11</td>
+    <td>2</td>
+  </tr>
+</table>
