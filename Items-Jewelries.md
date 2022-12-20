@@ -225,3 +225,21 @@
     <td>2</td>
   </tr>
 </table>
+
+# Living Brooch (4 x Elven Wood)
+
+**4 x Gold**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Distraction</th>
+    <th>Ranged Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>5</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+</table>
