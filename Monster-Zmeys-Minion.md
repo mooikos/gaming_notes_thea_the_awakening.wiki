@@ -1,0 +1,5 @@
+# lvl 5
+
+- health: ?-25-?
+- damage: ?-5-?
+- poison: ?-10-?
