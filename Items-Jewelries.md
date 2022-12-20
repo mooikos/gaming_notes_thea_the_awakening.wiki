@@ -359,3 +359,21 @@
     <td>true</td>
   </tr>
 </table>
+
+# Skull Ring (4 x Monster Bone)
+
+**4 x Monster Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Divination</th>
+    <th>Strenght</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>2</td>
+    <td>1</td>
+  </tr>
+</table>
