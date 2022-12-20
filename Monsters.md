@@ -27,6 +27,33 @@
 - [Orc Matriarch](Monster-Orc-Matriarch)
 - [Orc Witch](Monster-Orc-Witch)
 - [Orc Worker](Monster-Orc-Worker)
+- [Ravenous Crow](Monster-Ravenous-Crow)
+- [Scavenger](Monster-Scavenger)
+- [Shade](Monster-Shade)
+- [Shadow Creature](Monster-Shadow-Creature)
 - [Skeleton](Monster-Skeleton)
+- [Spider Queen](Monster-Spider-Queen)
+- [Starving Wolf](Monster-Starving-Wolf)
+- [Striga](Monster-Striga)
+- [Striga Master](Monster-Striga-Master)
+- [Striga Mistress](Monster-Striga-Mistress)
+- [Syrin](Monster-Syrin)
+- [Though Bat](Monster-Though-Bat)
+- [Topielec](Monster-Topielec)
+- [Unliving Corpse](Monster-Unliving-Corpse)
 - [Utopiec](Monster-Utopiec)
+- [Vily](Monster-Vily)
 - [Warped Snake](Monster-Warped-Snake)
+- [Werewolf](Monster-Werewolf)
+- [Wild Boar](Monster-Wild-Boar)
+- [Wolf](Monster-Wolf)
+- [Wraith](Monster-Wraith)
+- [Zmeys Minion](Monster-Zmeys-Minion)
+
+
+
+
+
+
+
+
