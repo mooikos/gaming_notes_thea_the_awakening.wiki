@@ -73,3 +73,19 @@
     <td>6</td>
   </tr>
 </table>
+
+# Battle Slingshot (4 x Iron)
+
+**4 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Ranged Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>64</td>
+    <td>7</td>
+  </tr>
+</table>
