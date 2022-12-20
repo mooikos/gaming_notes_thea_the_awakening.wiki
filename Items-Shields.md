@@ -396,3 +396,41 @@
     <td>7</td>
   </tr>
 </table>
+
+# Shield (7 x Steel)
+
+**4 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>108</td>
+    <td>7</td>
+    <td>6</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**6 x Malachite**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Medic</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>102</td>
+    <td>7</td>
+    <td>8</td>
+    <td>2</td>
+  </tr>
+</table>
