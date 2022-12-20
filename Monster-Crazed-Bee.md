@@ -9,4 +9,4 @@
 
 - health: ?-3-?
 - piercing: ?-4-?
-- poison: ?-1-?
+- poison: ?-1-2-?
