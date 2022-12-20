@@ -89,3 +89,19 @@
     <td>7</td>
   </tr>
 </table>
+
+# Peruns Arrowbearer (4 x Mithrill)
+
+**4 x Scaled Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Ranged Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>48</td>
+    <td>14</td>
+  </tr>
+</table>
