@@ -23,7 +23,10 @@
         - 4 x [Hulking Rat](Monster-Hulking-Rat) (1-?)
         - 1 x [Skeleton](Monster-Skeleton) (?)
       - Reward
-        - 
+        - weapons (?-2-?)
+        - materials (?-16-?)
+        - metals (?-7-?)
+        - food
 - (2) Nah, maybe later.
   - ?
 - (3) ?
