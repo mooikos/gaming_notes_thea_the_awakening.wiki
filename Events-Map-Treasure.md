@@ -2,11 +2,11 @@
 
 - **2/2**
 - (1) (1 skull) Search.
-  - (1/1) You search the ruins and find an interesting building to explore, but it seems half submerged in water. As you enter, a creature comes out from the waters and attack you!
+  - (1/2) You search the ruins and find an interesting building to explore, but it seems half submerged in water. As you enter, a creature comes out from the waters and attack you!
     - (1) (fight) To arms!
       - (1/1)
-        - 1 x Utopiec (?-5-?)
-        - 3 x Warped Snake (1-2-?)
+        - 1 x [Utopiec](Monster-Utopiec) (?-5-?)
+        - 3 x [Warped Snake](Warped-Snake) (1-2-?)
       - Reward
         - weapons (?-1-?)
         - armours (?-1-?)
@@ -17,6 +17,13 @@
           - Result: +1 research & +2 experience
       - Defeat
         - ?
+  - (1/2) You open one of the buildings, a strange looking, stone and metal-built affair, and you hear a clunking noise, then ..
+    - (1) (fight) To arms!
+      - (1/1)
+        - 4 x [Hulking Rat](Monster-Hulking-Rat) (1-?)
+        - 1 x [Skeleton](Monster-Skeleton) (?)
+      - Reward
+        - 
 - (2) Nah, maybe later.
   - ?
 - (3) ?
