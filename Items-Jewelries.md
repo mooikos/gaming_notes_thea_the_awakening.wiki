@@ -339,3 +339,23 @@
     <td>1</td>
   </tr>
 </table>
+
+# Syrins Bracelet (4 x Malachite)
+
+**4 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Fast Reaction</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>5</td>
+    <td>true</td>
+  </tr>
+</table>
