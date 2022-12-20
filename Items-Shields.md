@@ -225,7 +225,15 @@
     <td>9</td>
     <td>12</td>
     <td>5</td>
-    <td>["+4 adrenaline_boost", "+1 craft", "+3 dexterity", "+2 perception", "+2 shielding", "+2 sixth_sense", "+3 strenght"]</td>
+    <td>
+      +4 adrenaline_boost<br>
+      +1 craft<br>
+      +3 dexterity<br>
+      +2 perception<br>
+      +2 shielding<br>
+      +2 sixth_sense<br>
+      +3 strength
+    </td>
   </tr>
   <tr>
     <td>Good</td>
@@ -233,6 +241,6 @@
     <td>11</td>
     <td>14</td>
     <td>6</td>
-    <td>["+1 ranged_damage"]</td>
+    <td>+1 ranged_damage</td>
   </tr>
 </table>
