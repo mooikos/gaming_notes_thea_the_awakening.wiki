@@ -240,3 +240,21 @@
     <td>2</td>
   </tr>
 </table>
+
+# Monsterbone Shell (14 x Monster Bone)
+
+**7 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>182</td>
+    <td>12</td>
+    <td>1</td>
+  </tr>
+</table>
