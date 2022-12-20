@@ -1,0 +1,81 @@
+# Small Amber Charm (4 x Amber)
+
+**4 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**4 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Concentration</th>
+    <th>Gathering</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>6</td>
+    <td>true</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**4 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Concentration</th>
+    <th>Gathering</th>
+    <th>Craft</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>3</td>
+    <td>true</td>
+    <td>2</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Concentration</th>
+    <th>Gathering</th>
+    <th>Folklore</th>
+  </tr>
+  <tr>
+    <td>Bad</td>
+    <td>8</td>
+    <td>true</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>6</td>
+  </tr>
+</table>
