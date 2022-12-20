@@ -1,0 +1,11 @@
+# lvl 4
+
+- health: ?-36-?
+- blunt: ?-24-?
+- poison: ?-5-?
+
+# lvl 5
+
+- health: ?-35-?
+- damage: ?-36-?
+- poison: ?-3-?
