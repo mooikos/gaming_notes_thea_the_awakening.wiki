@@ -1,0 +1,13 @@
+# lvl 6
+
+- health: ?-25-?
+- shielding: ?-9-?
+- damage: ?-23-?
+- leech: ?-10-?
+
+# lvl 8
+
+- health: ?-23-?
+- piercing: ?-21-?
+- poison: ?-2-?
+- leech: ?-8-?
