@@ -9,7 +9,7 @@
 
 - health: ?-20-23-?
 - shielding: 0-5-?
-- damage: ?-26-26-?
-- blunt: 0-?-28-?
-- piercing: 0-?-17-?
+- damage: 0 or ?-26-26-?
+- blunt: 0 or ?-28-?
+- piercing: 0 or ?-17-?
 - leech: 0-6-?
