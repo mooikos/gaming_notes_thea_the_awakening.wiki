@@ -69,3 +69,43 @@
     <td>2</td>
   </tr>
 </table>
+
+# Studded Staff (4 x Iron)
+
+**3 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
+
+**5 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Piercing</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>55</td>
+    <td>3</td>
+  </tr>
+</table>
+
+**4 x Clay**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+</table>
