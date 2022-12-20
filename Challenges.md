@@ -6,4 +6,5 @@
 - [Intellect](Challenge-Intellect)
 - [Physical](Challenge-Physical)
 - [Sneaking](Challenge-Sneaking)
+- [Social](Challenge-Social) (by monster)
 - [Tactic](Challenge-Tactic)
