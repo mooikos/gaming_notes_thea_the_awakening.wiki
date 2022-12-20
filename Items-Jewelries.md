@@ -401,3 +401,85 @@
     <td>1</td>
   </tr>
 </table>
+
+# Wooden Ring (4 x Wood)
+
+**4 x Iron**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Sturdiness</th>
+    <th>Armour</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Sturdiness</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Sturdiness</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Sturdiness</th>
+    <th>Gathering</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>5</td>
+    <td>2</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Gold**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Sturdiness</th>
+    <th>Ranged Damage</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>7</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+</table>
