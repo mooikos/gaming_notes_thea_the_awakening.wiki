@@ -84,3 +84,76 @@
     <td>2</td>
   </tr>
 </table>
+
+# Heavy Fur Briganding (6 x Fur Leather)
+
+**6 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>81</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>8</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**8 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>72</td>
+    <td>7</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**6 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>108</td>
+    <td>8</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**6 x Dryad Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>50</td>
+    <td>10</td>
+    <td>1</td>
+  </tr>
+</table>
