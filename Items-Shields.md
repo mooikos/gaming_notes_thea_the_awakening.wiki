@@ -244,3 +244,99 @@
     <td>+1 ranged_damage</td>
   </tr>
 </table>
+
+# Buckler (7 x Iron)
+
+**4 x Leather**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Dexterity</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>71</td>
+    <td>5</td>
+    <td>5</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>110</td>
+    <td>3</td>
+    <td>4</td>
+  </tr>
+</table>
+
+**6 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Bad</td>
+    <td>106</td>
+    <td>2</td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>88</td>
+    <td>3</td>
+    <td>5</td>
+  </tr>
+</table>
+
+**4 x Elven Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Attractiveness</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>94</td>
+    <td>4</td>
+    <td>5</td>
+    <td>2</td>
+  </tr>
+</table>
+
+**4 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>110</td>
+    <td>4</td>
+    <td>5</td>
+  </tr>
+</table>
