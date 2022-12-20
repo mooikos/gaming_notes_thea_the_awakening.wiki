@@ -157,3 +157,71 @@
     <td>1</td>
   </tr>
 </table>
+
+# Dark Pendant (4 x Dark Wood)
+
+**4 x Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Feint</th>
+    <th>Folklore</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Bone**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Feint</th>
+    <th>Folklore</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>3</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Amber**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Feint</th>
+    <th>Folklore</th>
+    <th>Gathering</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>6</td>
+    <td>3</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+</table>
+
+**4 x Dark Wood**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Feint</th>
+    <th>Folklore</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>10</td>
+    <td>4</td>
+    <td>2</td>
+  </tr>
+</table>
