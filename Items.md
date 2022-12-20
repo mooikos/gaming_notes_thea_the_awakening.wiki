@@ -10,10 +10,7 @@
 - [2H Pikes](Items-2H-Pikes)
 - [2H Staves](Items-2H-Staves)
 - [2H Swords](Items-2H-Swords)
-- [Bows](Items-Bows)
-- [Crossbows](Items-Crossbows)
-- [Jewelries](Items-Jewelries)
-- [Trinkets](Items-Trinkets)
+- [Shields](Items-Shields)
 
 ## Armours
 
@@ -21,6 +18,13 @@
 - [Armour Light](Items-Armour-Light)
 - [Armour Medium](Items-Armour-Medium)
 - [Armour Heavy](Items-Armour-Heavy)
+
+# Accessories
+
+- [Bows](Items-Bows)
+- [Crossbows](Items-Crossbows)
+- [Jewelries](Items-Jewelries)
+- [Trinkets](Items-Trinkets)
 
 ## Tools
 
