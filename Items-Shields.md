@@ -206,3 +206,33 @@
     <td>1</td>
   </tr>
 </table>
+
+# Spectra Kite (8 x Enchanted Bone)
+
+**6 x Ruby**
+<table>
+  <tr>
+    <th></th>
+    <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
+    <th>Magic</th>
+    <th>Random</th>
+  </tr>
+  <tr>
+    <td>Normal</td>
+    <td>92</td>
+    <td>9</td>
+    <td>12</td>
+    <td>5</td>
+    <td>["+4 adrenaline_boost", "+1 craft", "+3 dexterity", "+2 perception", "+2 shielding", "+2 sixth_sense", "+3 strenght"]</td>
+  </tr>
+  <tr>
+    <td>Good</td>
+    <td>69</td>
+    <td>11</td>
+    <td>14</td>
+    <td>6</td>
+    <td>["+1 ranged_damage"]</td>
+  </tr>
+</table>
