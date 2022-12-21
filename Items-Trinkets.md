@@ -214,10 +214,12 @@
   <tr>
     <th></th>
     <th>Weight</th>
+    <th>Shielding</th>
   </tr>
   <tr>
     <td>Normal</td>
-    <td>0</td>
+    <td>19</td>
+    <td>1</td>
   </tr>
 </table>
 
