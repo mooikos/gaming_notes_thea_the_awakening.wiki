@@ -6,7 +6,7 @@
 # lvl 3
 
 - health: ?-7-14-?
-- shielding: 0-2-?
+- shielding: 0-4-?
 - damage: 0 or ?-7-9-?
 - piercing: 0 or ?-7-?
 
