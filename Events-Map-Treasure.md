@@ -1,27 +1,31 @@
 # List
 
-- (3/3) You stumble across some ruins of an old city engulfed in mist and mistery.
+- (4/4) You stumble across some ruins of an old city engulfed in mist and mystery.
   - (1) (1 skull) Search.
-    - (1/3) You open one of the buildings, a strange looking, stone and metal-built affair, and you hear a clunking noise, then ..
+    - (2/4) You open one of the buildings, a strange looking, stone and metal-built affair, and you hear a clunking noise, then ..
       - (1) (fight) To arms!
-        - (1/1)
+        - (2/2)
           - 4 x [Hulking Rat](Monster-Hulking-Rat) (1-?)
-          - 1 x [Skeleton](Monster-Skeleton) (?)
+          - 1 x [Skeleton](Monster-Skeleton) (?-2-?)
         - Reward
-          - weapons (?-2-?)
-          - materials (?-16-?)
-          - metals (?-7-?)
+          - weapons (0-2-?)
+          - shields (0-1-?)
+          - armours (0-1-?)
+          - trinkets (0-1-?)
+          - leathers (0-1-?)
+          - materials (?-6-16-?)
+          - metals (?-7-12-?)
           - food
           - Take the stuff and leave this place
             - Result: +1 research & +2 experience
-    - (1/3) You search the buildings and discover a supply store still intact!
+    - (1/4) You search the buildings and discover a supply store still intact!
       - Reward
         - metals (?-10-?)
         - coal (?-5-?)
         - food
         - (1) Take your loot and exit the ruins
           - Result: +1 research & +2 experience
-    - (1/3) You search the ruins and find an interesting building to explore, but it seems half submerged in water. As you enter, a creature comes out from the waters and attack you!
+    - (1/4) You search the ruins and find an interesting building to explore, but it seems half submerged in water. As you enter, a creature comes out from the waters and attack you!
       - (1) (fight) To arms!
         - (1/1)
           - 1 x [Utopiec](Monster-Utopiec) (?-5-?)
