@@ -25,9 +25,12 @@
   <tr>
     <th></th>
     <th>Weight</th>
+    <th>Armour</th>
   </tr>
   <tr>
     <td>Normal</td>
+    <td>20</td>
+    <td>2</td>
   </tr>
 </table>
 
