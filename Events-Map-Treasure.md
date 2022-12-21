@@ -1,4 +1,4 @@
-# 
+# List
 
 - (2/2) You stumble across some ruins of an old city engulfed in mist and mistery.
   - (1) (1 skull) Search.
