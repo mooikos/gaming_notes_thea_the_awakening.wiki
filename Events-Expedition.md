@@ -1,4 +1,4 @@
-# list
+# List
 
 **a black wolf crosses your path and you feel it wants you to follow him somewhere**
 - (1) surely this is a sign from horos, let us follow him
