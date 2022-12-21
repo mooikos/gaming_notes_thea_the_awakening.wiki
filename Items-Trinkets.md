@@ -27,7 +27,8 @@
   </tr>
   <tr>
     <td>Normal</td>
-    <td>0</td>
+    <td>8</td>
+    <td>1</td>
   </tr>
   <tr>
     <td>Good</td>
