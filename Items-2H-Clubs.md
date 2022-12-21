@@ -130,6 +130,11 @@
     <td>320</td>
     <td>10</td>
   </tr>
+  <tr>
+    <td>Good</td>
+    <td>240</td>
+    <td>12</td>
+  </tr>
 </table>
 
 # Warhammer (7 x Steel)
