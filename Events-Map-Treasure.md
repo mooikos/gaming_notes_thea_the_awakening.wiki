@@ -30,6 +30,6 @@
           - Take the stuff and leave this place
             - Result: +1 research & +2 experience
   - (2) Nah, maybe later.
-    - ?
+    - Close event (can be re-done)
   - (3) ?
     - ?
