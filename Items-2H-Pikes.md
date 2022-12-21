@@ -153,7 +153,7 @@
   <tr>
     <th></th>
     <th>Weight</th>
-    <th>Damage</th>
+    <th>Piercing</th>
   </tr>
   <tr>
     <td>Normal</td>
