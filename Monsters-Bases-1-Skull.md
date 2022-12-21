@@ -1,0 +1,21 @@
+# Hungry Unliving
+
+- **1/1**
+- You approach your enemy and have time to decide your plan of action!
+  - (1) (1 x fight) The undead filth must be slain now!
+    - ?
+  - (2) (1 x tactic) Killing those undead fiends is a must ..
+    - (1/1) With the scent of blood and sweat, you plan to lure ..
+      - (1) Right, start the tactical approach
+        - (1/1) 2 x tactic (?-3-?)
+        - Reward
+          - shields (?-1-?)
+          - bones (?-1-?)
+          - food
+          - Good take their stuff and continue
+            - Result: +1 research & +2 experience
+  - (3) ?
+    - ?
+  - (4) ?
+    - ?
+  - (5) Actually, retreat!
