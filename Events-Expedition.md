@@ -1,5 +1,27 @@
 # list
 
+**a black wolf crosses your path and you feel it wants you to follow him somewhere**
+- (1) surely this is a sign from horos, let us follow him
+  - (1/1) you follow the beast and it soon disappears, but in its stead, you find a ..
+    - (1) (need elf) an elf in your team knows how to ease the pain of rabid animals. they can ..
+      - Rewards
+        - bones: ?-8-?
+        - leathers: ?-5-?
+        - 1 elf: +2 will
+          - Result: +1 research & +2 experience
+    - (2) (2 x fight) kill the beasts
+      - ?
+    - (3)
+      - ?
+    - (4)
+      - ?
+    - (5) ?
+      - ?
+    - (6) it's too risky leave
+      - ?
+- (2) better leave it alone
+  - leave
+
 **as you make your way through the terrain, your herbalist spots an area where you ..**
 - (1) your village needs the herbs, send the herbalist to pick them and keep watch
   - (1/1) your herbalist carefully picks the right herbs, while the rest of the men ..
