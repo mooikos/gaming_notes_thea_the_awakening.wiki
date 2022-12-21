@@ -75,3 +75,45 @@
   - ?
 - (4) there is no time for this, leave.
   - ?
+
+**you come across some dead bodies, likely left here by bandits as they seem stripped ..**
+- (1/1)
+  - (1) prepare a burial ritual for the dead
+    - (2/6) you feel your God's grace upon you. alas, the underworld is beyond reach and ..
+      - Rewards
+        - 2/8 characters: bless of magic (+3 magic)
+        - (1) (2 x fight) they must be destroyed
+          - 2 x [Forlon Wraith](Monster-Forlon-Wraith) (?-4-?)
+          - 2 x [Wraith](Monster-Wraith) (?-3-?)
+            - Rewards
+              - ?
+        - (2) (? x hex) let us use veles' might and banish those souls
+          - 2 x hex (?-?-?)
+            - Rewards
+              - 8/8 characters: bless on intelligence (+5 intelligence)
+              - Result: +1 research & +2 experience
+    - (2/6) alas, the underworld is beyond reach and these wretched souls rise up against ..
+      - (1) (2 x tactic) the lord of light may guide you to smite these creatures ..
+        - ?
+          - Rewards
+            - 11/11 characters: bless of health (+8 health)
+            - Result: +1 research & +2 experience
+    - (1/6) you complete the burial rights and this time, the dead seem to remain
+      - Rewards
+        - 11/11 characters: bless on intelligence (+5 intelligence)
+        - Result: +1 research & +2 experience
+    - (1/6) prepare a burial for the dead
+      - Rewards
+        - 1/8 characters: +1 health
+        - Result: +1 research & +2 experience
+  - (2) (need veles) veles may not like it, but let's just leave
+    - (1/1) 3/8 characters: curse of the darkness (-5 will)
+    - Result: +1 experience
+  - (3) ?
+    - ?
+  - (4) ?
+    - ?
+  - (5) ?
+    - ?
+  - (6) let's just leave
+    - Result: +1 experience  
