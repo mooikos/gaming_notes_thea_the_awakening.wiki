@@ -207,10 +207,14 @@
   <tr>
     <th></th>
     <th>Weight</th>
+    <th>Armour</th>
+    <th>Shielding</th>
   </tr>
   <tr>
     <td>Normal</td>
-    <td>0</td>
+    <td>280</td>
+    <td>17</td>
+    <td>2</td>
   </tr>
 </table>
 
