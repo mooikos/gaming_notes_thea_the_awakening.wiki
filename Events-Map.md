@@ -44,7 +44,7 @@
           - metals: ?-5-?
           - materials: ?-3-?
           - 1/5 characters: +1 strength
-          - Result: +1 research & +4 experience
+          - Result: +1 research & +2 experience
     - (2) ?
       - ?
     - (3) ?
