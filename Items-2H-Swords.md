@@ -295,10 +295,14 @@
   <tr>
     <th></th>
     <th>Weight</th>
+    <th>Damage</th>
+    <th>Shielding</th>
   </tr>
   <tr>
     <td>Normal</td>
-    <td>0</td>
+    <td>220</td>
+    <td>9</td>
+    <td>5</td>
   </tr>
 </table>
 
