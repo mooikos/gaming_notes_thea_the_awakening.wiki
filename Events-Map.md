@@ -1,0 +1,26 @@
+# list
+
+- as you make your way through the terrain, your herbalist spots an area where you ..
+  - (1) your village needs the herbs, send the herbalist to pick them and keep watch
+    - (1/1) your herbalist carefully picks the right herbs, while the rest of the men ..
+      - Reward
+        - herbs: ?-26-?
+        - fibers: ?-5-?
+      - (1) take what you've already got and leave the place
+        - Result: +1 experience
+      - (2) the leader of your party steps up: 'with the grace of swarog we have survived ..
+        - (1/1) the men walk carefully down the path, trying their best not to touchs ..
+          - (1) (3 x fight) attack! fight
+            - (1/1)
+              - 1 x [Spider Queen](Monster-Spider-Queen) (?-6-?)
+              - 3 x [Blood Spider](Monster-Blood-Spider) (?-3-4-?)
+              - 4 x [Malicious Spider](Monster-Malicious-Spider) (1-?)
+            - Rewards
+              - ?
+              - Result: +1 research & +4 experience
+      - (3) ?
+        - ?
+      - (4) ?
+        - ? 
+  - (2) the herbs are not worth the risk, leave the place before you discover why the ..
+    - ?
