@@ -278,6 +278,11 @@
     <th>Armour</th>
   </tr>
   <tr>
+    <td>Bad</td>
+    <td>92</td>
+    <td>4</td>
+  </tr>
+  <tr>
     <td>Normal</td>
     <td>76</td>
     <td>6</td>
